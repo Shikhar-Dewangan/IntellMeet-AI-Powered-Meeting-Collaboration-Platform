@@ -113,8 +113,4 @@ Potential future improvements include:
 - Improved notifications and task assignment workflows.
 - Additional collaboration and accessibility features.
 
-## 👥 Contributors
-
-This project was developed as a collaborative project under the Zidio Development program.
-Project Contributors : Apoorva Kadiyala & Shikhar Dewangan
                        
